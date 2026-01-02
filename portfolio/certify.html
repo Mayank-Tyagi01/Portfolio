@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Certificates</title>
+
+<style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(to right, #ffffff, #ffd9b0);
+    padding: 40px 20px;
+}
+
+/* Title */
+h1{
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+    color: #333;
+    animation: fadeInDown 1s ease;
+}
+
+/* Grid Layout */
+.project-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 35px;
+    padding: 10px;
+}
+
+/* Animated Project Card */
+.project-card{
+    background: #ffffffd8;
+    border-radius: 20px;
+    padding: 22px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    backdrop-filter: blur(6px);
+    transition: all 0.35s ease;
+    transform: translateY(30px);
+    opacity: 0;
+    animation: fadeUp 1s forwards;
+}
+
+/* 3D Hover effect */
+.project-card:hover{
+    transform: translateY(-12px) scale(1.03);
+    box-shadow: 0 18px 30px rgba(0,0,0,0.25);
+}
+
+/* Image Wrapper */
+.project-img-wrapper{
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    border-radius: 15px;
+    margin-bottom: 18px;
+}
+
+.project-img-wrapper img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.4s ease;
+}
+
+.project-card:hover img{
+    transform: scale(1.12);
+}
+
+/* Text Content */
+.project-card h2{
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.project-card p{
+    color: #b87c00;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* Fade-up animation */
+@keyframes fadeUp{
+    0%{
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    100%{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Title animation */
+@keyframes fadeInDown{
+    0%{
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    100%{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>My Certificates</h1>
+
+<div class="project-container">
+
+    
+    <div class="project-card">
+        <div class="project-img-wrapper">
+            <img src="front.png" alt="certificate">
+        </div>
+        <h2>Introduction to FrontEnd Development</h2>
+        
+    </div>
+
+    
+    <div class="project-card">
+        <div class="project-img-wrapper">
+            <img src="js.png" alt="JavaScript certificate">
+        </div>
+        <h2>JavaScript for Beginers</h2>
+        
+    </div>
+
+
+    <div class="project-card">
+        <div class="project-img-wrapper">
+            <img src="ai.png" alt="AI Certificate">
+        </div>
+        <h2>Yuva AI for All</h2>
+        
+    </div>
+
+    
+    <div class="project-card">
+        <div class="project-img-wrapper">
+            <img src="gen.png" alt="gen ai certificate">
+        </div>
+        <h2>Introduction to Generative AI</h2>
+        
+    </div>
+
+    
+    <div class="project-card">
+        <div class="project-img-wrapper">
+            <img src="excel.png" alt="ms excel certificate">
+        </div>
+        <h2>Getting Started with Microsoft Excel</h2>
+        
+    </div>
+
+    
+    <div class="project-card">
+        <div class="project-img-wrapper">
+            <img src="business.png" alt=" buisness certificate">
+        </div>
+        <h2>buisness Analysis & Process Management</h2>
+        
+    </div>
+
+</div>
+
+</body>
+</html>

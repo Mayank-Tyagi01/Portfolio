@@ -1,0 +1,126 @@
+<div class="skill-section">
+    <h2 class="skill-title">MY SKILLS</h2>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/732/732212.png" alt="HTML Logo">
+            <p>HTML</p>
+        </div>
+
+        <div class="skill-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/732/732190.png" alt="CSS Logo">
+            <p>CSS</p>
+        </div>
+
+        <div class="skill-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png" alt="JavaScript Logo">
+            <p>JavaScript</p>
+        </div>
+
+         <div class="skill-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/30/React_Logo_SVG.svg" alt="React Logo">
+            <p>React</p>
+        </div>
+        <div class="skill-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/4248/4248443.png" alt="SQL Logo">
+            <p>SQL</p>
+        </div>
+
+        <div class="skill-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Office_Word_2007_logo.svg" alt="MS Word Logo">
+            <p>MS Word</p>
+        </div>
+
+        
+
+        <div class="skill-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/888/888874.png" alt="Word Logo">
+            <p>PowerPoint</p>
+        </div>
+
+    </div>
+</div>
+
+<style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    background: linear-gradient(to right, #ffffff, #ffd9b0);
+}
+
+/* Main Section */
+.skill-section{
+    width: 100%;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+/* Title */
+.skill-title{
+    font-size: 2.3rem;
+    color: #333;
+    margin-bottom: 30px;
+    animation: fadeDown 1s ease;
+}
+
+/* Skills Grid */
+.skills-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 25px;
+    justify-content: center;
+}
+
+/* Skill Card */
+.skill-card{
+    background: #ffffffd8;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+    animation: fadeUp 1s ease;
+}
+
+/* Icon */
+.skill-card img{
+    width: 70px;
+    margin-bottom: 10px;
+    transition: transform 0.4s ease;
+}
+
+/* Text */
+.skill-card p{
+    font-size: 1rem;
+    font-weight: 600;
+    color: #b37400;
+}
+
+/* Hover Animation */
+.skill-card:hover{
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 18px 30px rgba(0,0,0,0.25);
+    background: #fff4db;
+}
+
+.skill-card:hover img{
+    transform: scale(1.15);
+}
+
+/* Animations */
+@keyframes fadeUp{
+    0%{ opacity:0; transform: translateY(40px); }
+    100%{ opacity:1; transform: translateY(0); }
+}
+
+@keyframes fadeDown{
+    0%{ opacity:0; transform: translateY(-30px); }
+    100%{ opacity:1; transform: translateY(0); }
+}
+</style>

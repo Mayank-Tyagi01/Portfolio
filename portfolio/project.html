@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Projects</title>
+
+<style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(to right, #ffffff, #ffd9b0);
+    padding: 40px 20px;
+}
+
+/* Title */
+h1{
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+    color: #333;
+    animation: fadeInDown 1s ease;
+}
+
+/* Grid Layout */
+.project-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 35px;
+    padding: 10px;
+}
+
+/* Animated Project Card */
+.project-card{
+    background: #ffffffd8;
+    border-radius: 20px;
+    padding: 22px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    backdrop-filter: blur(6px);
+    transition: all 0.35s ease;
+    transform: translateY(30px);
+    opacity: 0;
+    animation: fadeUp 1s forwards;
+}
+
+/* 3D Hover effect */
+.project-card:hover{
+    transform: translateY(-12px) scale(1.03);
+    box-shadow: 0 18px 30px rgba(0,0,0,0.25);
+}
+
+/* Image Wrapper */
+.project-img-wrapper{
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    border-radius: 15px;
+    margin-bottom: 18px;
+}
+
+.project-img-wrapper img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.4s ease;
+}
+
+.project-card:hover img{
+    transform: scale(1.12);
+}
+
+/* Text Content */
+.project-card h2{
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.project-card p{
+    color: #b87c00;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* Fade-up animation */
+@keyframes fadeUp{
+    0%{
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    100%{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Title animation */
+@keyframes fadeInDown{
+    0%{
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    100%{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>My Projects</h1>
+
+<div class="project-container">
+
+    <!-- Amazon Clone -->
+    <div class="project-card">
+        <div class="project-img-wrapper">
+            <img src="am.jpg" alt="Amazon Clone">
+        </div>
+        <h2>Amazon Clone</h2>
+        <p>A fully responsive Amazon-style webpage replicating layouts and UI elements.</p>
+    </div>
+
+    <!-- Calculator -->
+    <div class="project-card">
+        <div class="project-img-wrapper">
+            <img src="c.jpg" alt="Calculator">
+        </div>
+        <h2>Calculator</h2>
+        <p>A basic and clean calculator application performing arithmetic operations.</p>
+    </div>
+
+    <!-- Netflix Clone -->
+    <div class="project-card">
+        <div class="project-img-wrapper">
+            <img src="nt.jpg" alt="Netflix Clone">
+        </div>
+        <h2>Netflix Clone</h2>
+        <p>A stylish video streaming UI inspired by Netflix’s homepage design.</p>
+    </div>
+
+    <!-- Endless Runner Game -->
+    <div class="project-card">
+        <div class="project-img-wrapper">
+            <img src="g.jpg" alt="Runner Game">
+        </div>
+        <h2>Endless Runner Game</h2>
+        <p>An engaging endless runner game with obstacles, power-ups and smooth controls.</p>
+    </div>
+
+</div>
+
+</body>
+</html>
